@@ -1,8 +1,5 @@
 ![image-1313240240](https://github.com/Scrut1ny/GrapheneOS-Guide/assets/53458032/fd537eec-0144-47aa-9e72-4bd65eb3964c)
 
-- I collaborated with [NBTV](https://www.youtube.com/@NaomiBrockwellTV) to produce this [YouTube video](https://youtu.be/wg00QkcpOOM) accompanying this guide.
-- Please don't hesitate to propose any additions or improvements to this guide. Whether it's links, configurations, apps, or any other suggestions, I welcome your input.
-
 
 
 
@@ -12,16 +9,15 @@
 <summary>Click to expand...</summary>
 
 - 📱 Mobile Phone
-  - Purchase a new `Google Pixel` with `cash` from a local store (including the [Google Store](https://store.google.com/magazine/locations)) and avoid Verizon, as they lock the OEM.
-    - *Ensure the transaction remains anonymous to avoid linking the phone's IMEI to your identity.*
+  - Purchase a `Motorola Signature 27` or `Google Pixel` with `cash` from a local store.
+    - Warning: Avoid purchasing from Verizon, AT&T, and T-Mobile as they're known for locking the OEM.
+    - Ensure the transaction remains anonymous to avoid linking the phone's identity to yours.
 
 - 📶 Mobile Carrier
-  - Global
-    - [KeepGo eSIM](https://www.keepgo.com/) Works in 100+ countries. $3/GB data in USA or Europe. No Expiry. Buy with crypto or prepaid card and use throwaway email. 
   - USA
     - [Cape](https://www.cape.co/get-cape) - America’s privacy-first mobile carrier. A premium, nationwide cell service for $99/month, with no hidden costs.
-    - [Mint Mobile](https://www.mintmobile.com/) (T-Mobile) Pre-paid SIM card.
     - [Calyx hotspot](https://calyxinstitute.org/membership/internet) for unlimited, unthrottled, anonymous connectivity.
+    - [Mint Mobile](https://www.mintmobile.com/) (T-Mobile) Pre-paid SIM card.
   - EU
 
 - 📳 Configuring Mobile Carrier
@@ -29,11 +25,9 @@
 - 🌐 Utilizing Port 53 (*DNS*) with a VPN on Public Wi-Fi
   - Connect to a VPN service, configuring it to use port 53. This disguises VPN traffic as DNS queries, bypassing login requirements on public WiFi with captive portal networks, ensuring unrestricted internet access while preserving privacy and security.
 
-- 📲 Mobile Accessories (optional)
-  - Protective Case/Cover
-      - [Google Pixel](https://www.amazon.com/stores/page/1AEDD91F-AFDC-49AA-A7F4-2BF2A6AEBD57/search?terms=Google%20Pixel)
+- 📲 Mobile Accessories
+  - Protective Case
   - Privacy Screen Protector
-      - [Google Pixel](https://www.amazon.com/stores/page/EE20BD00-A914-460E-B3CC-12A13BB945E2)
 
 </details>
 
@@ -61,48 +55,38 @@
 <summary>Click to expand...</summary>
 
 #### Network & internet
-* Settings > Network & internet > Internet > Carrier Settings ⚙️ > Preferred network type > `LTE only` ✅ (*if you don't have 5G*)
-* Settings > Network & internet > Internet > Carrier Settings ⚙️ > `Allow 2G` ❌
-    * *Setting may not exist on your phone*
-* Settings > Network & internet > Internet > *Select your Wi-Fi* ⚙️ > *select pen icon* > Advanced options > Privacy > `Use per-connection randomized MAC (default)` ✅
-* Settings > Network & internet > Private DNS > Private DNS provider hostname: `dns.quad9.net` ✅
-    * *Only enable if you're **NOT** using a custom DNS configuation with your VPN, or else the private DNS will override the VPNs DNS.*
-* Settings > Network & internet > Internet connectivity checks > `Disabled` ❌
-    * *Make sure to enable again for captive portals used via public Wi-Fi!*
+- Private DNS > Private DNS provider hostname: `dns.quad9.net` ✅
+  - *Only enable if you're **NOT** using a custom DNS configuation with your VPN, or else the private DNS will override the VPNs DNS.*
+  - *If you're using a VPN, then set the mode to `Automatic`.*
+- Internet connectivity checks > `Off` ❌
+  - *Make sure to enable again for captive portals used via public Wi-Fi!*
+- Mobile network security > `2G network protection` ✅
 
-#### Apps
-- Settings > Apps > Default apps (*Set your favorite default apps here*) ✅
+#### Sound & vibration
+- `Vibration & haptics` ❌
+- `Dial pad tones` ❌
+- `Screen locking sound` ❌
+- `Charging sounds and vibration` ❌
+- `Tap & click sounds` ❌
+- `Always show icon when in vibrate mode` ❌
+
+#### Display
+- `Adaptive Brightness` ✅
+- Lock screen > Notifications on lock screen > `Show sensitive content` ❌
+- Screen timeout > `1 minute` ✅
+- `Dark Theme` ✅
+- `Auto-rotate screen` ✅
+- `Screen protector mode` ✅ (If you have screen protector)
 
 #### Battery
 - Settings > Battery > `Battery Percentage` ✅
 
-#### Sound & vibration
-- Settings > Sound & vibration > `Vibration & haptics` ❌
-- Settings > Sound & vibration > `Dial pad tones` ❌
-- Settings > Sound & vibration > `Screen locking sound` ❌
-- Settings > Sound & vibration > `Charging sounds and vibration` ❌
-- Settings > Sound & vibration > `Touch sounds` ❌
-- Settings > Sound & vibration > `Always show icon when in vibrate mode` ❌
-
-#### Display
-- Settings > Display > `Adaptive Brightness` ✅
-- Settings > Display > `Auto-rotate screen` ✅
-- Settings > Display > Lock Screen > Privacy > `Show sensitive content only when unlocked` ✅
-- Settings > Display > Lock Screen > `Wake screen for notifications` ❌
-- Settings > Display > Screen timeout > `1 minute` ✅
-- Settings > Display > `Dark Theme` ✅
-- Settings > Display > `Increase touch sensitivity` ✅ (If you have screen protector)
-
-#### Security
-- Settings > Security > Auto reboot > `12 Hours` ✅
-- Settings > Security > `Scramble PIN input layout` ✅
-
-#### Privacy
-- Settings > Privacy > Permission manager > Customize Everything! ✅
-  - Use [exodus-privacy](https://reports.exodus-privacy.eu.org/) to assess if an app has excessive trackers or questionable permissions.
-
-#### System
-- Settings > System > Language & Input > on screen keyboard > GraphineOS Keyboard > Appearance & Layouts > Theme > `Material Dark` ✅
+#### Security & privacy
+- Exploit protection > Auto reboot > `12 hours` ✅
+- Exploit protection > USB-C port > `Charging-only when locked` ✅
+- Exploit protection > Turn off Wi-Fi automatically > `10 minutes` ✅
+- Exploit protection > Turn off Bluetooth automatically > `2 minutes` ✅
+- More security & privacy > `Show media on lock screen` ✅ (optional)
 
 </details>
 
@@ -265,3 +249,10 @@
 ## Carrier
 
 </details>
+
+
+
+
+
+## 📰 News
+- I collaborated with [NBTV](https://www.youtube.com/@NaomiBrockwellTV) to produce this [YouTube video](https://youtu.be/wg00QkcpOOM) accompanying this guide.
