@@ -12,6 +12,7 @@
   - Purchase a `Motorola Signature 27` or `Google Pixel` with `cash` from a local store.
     - Warning: Avoid purchasing from Verizon, AT&T, and T-Mobile as they're known for locking the OEM.
     - Ensure the transaction remains anonymous to avoid linking the phone's identity to yours.
+    - Check which Pixels are officially supported and their end-of-support dates before buying: [GrapheneOS supported devices tracker](https://secure-os.org/articles/grapheneos-supported-devices/) (production vs experimental models, updated from grapheneos.org).
 
 - 📶 Mobile Carrier
   - USA
